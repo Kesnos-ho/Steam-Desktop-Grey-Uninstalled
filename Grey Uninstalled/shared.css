@@ -12,21 +12,13 @@
  */
 
 /* Styles for library tiles */
-.Panel[role="link"]:has(.DownloadArrow, .N8aJrSpxQ6II4CY_aFdYI, .QTJZotuAt67vK7Sa2Wjus) img {
+.Panel[role="link"]:has(.DownloadArrow, .mA39Hqv8LacDppegb_Q_Z, .N8aJrSpxQ6II4CY_aFdYI, .QTJZotuAt67vK7Sa2Wjus) img {
   opacity: var(--uninstalled-opacity);
   filter: grayscale(var(--uninstalled-grayscale));
 }
-.Panel[role="link"]:has(.DownloadArrow, .N8aJrSpxQ6II4CY_aFdYI, .QTJZotuAt67vK7Sa2Wjus):focus img {
-  opacity: var(--uninstalled-focus-opacity);
-  filter: grayscale(var(--uninstalled-focus-grayscale));
-}
+/*mA39Hqv8LacDppegb_Q_Z, kX-tIJx4a9vKVuUkKJARv ?*/
 
-/* Style for main screen tiles */
-.Panel[role="listitem"]:has(.DownloadArrow, .N8aJrSpxQ6II4CY_aFdYI, .QTJZotuAt67vK7Sa2Wjus) .Panel[role="link"] img {
-  opacity: var(--uninstalled-opacity);
-  filter: grayscale(var(--uninstalled-grayscale));
-}
-.Panel[role="listitem"]:has(.DownloadArrow, .N8aJrSpxQ6II4CY_aFdYI, .QTJZotuAt67vK7Sa2Wjus) .Panel[role="link"]:focus img {
+.Panel[role="link"]:has(.DownloadArrow, .mA39Hqv8LacDppegb_Q_Z, .N8aJrSpxQ6II4CY_aFdYI, .QTJZotuAt67vK7Sa2Wjus):focus img {
   opacity: var(--uninstalled-focus-opacity);
   filter: grayscale(var(--uninstalled-focus-grayscale));
 }
